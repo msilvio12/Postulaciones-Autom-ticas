@@ -1,0 +1,1 @@
+-Postulaciónes automaticas para mandar C.V. en plataformas laborales
